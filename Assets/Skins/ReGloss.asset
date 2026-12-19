@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: ReGloss
   m_EditorClassIdentifier: Assembly-CSharp::SkinData
   skinName: ReGloss Outfit
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: bede87f458e1d494a9a06b68e23904ef, type: 3}
   outfitName: ReGlossOutfit

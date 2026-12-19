@@ -20,11 +20,10 @@ ModelImporter:
     animationImportErrors: 
     animationImportWarnings: "\nClip 'Armature|ArmatureAction' has import animation
       warnings that might lower retargeting quality:\nNote: Activate translation
-      DOF on avatar to improve retargeting quality.\n\t'Cintura' has translation
-      animation that will be discarded.\n\t'PechoBajo' has scale animation that will
-      be discarded.\n\t'Femur.L' is inbetween humanoid transforms and has rotation
-      animation that will be discarded.\n\t'Femur.R' is inbetween humanoid transforms
-      and has rotation animation that will be discarded.\n"
+      DOF on avatar to improve retargeting quality.\n\t'PechoBajo' has scale animation
+      that will be discarded.\n\t'Femur.L' is inbetween humanoid transforms and has
+      rotation animation that will be discarded.\n\t'Femur.R' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n"
     animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 0
     importAnimatedCustomProperties: 0
@@ -38,69 +37,11 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: Armature|ArmatureAction
-      takeName: Armature|ArmatureAction
-      internalID: 4781951162920444690
-      firstFrame: 0
-      lastFrame: 159
-      wrapMode: 0
-      orientationOffsetY: 0
-      level: 0
-      cycleOffset: 0
-      loop: 0
-      hasAdditiveReferencePose: 0
-      loopTime: 0
-      loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
-      loopBlendPositionXZ: 0
-      keepOriginalOrientation: 0
-      keepOriginalPositionY: 1
-      keepOriginalPositionXZ: 0
-      heightFromFeet: 0
-      mirror: 0
-      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
-      curves: []
-      events: []
-      transformMask: []
-      maskType: 3
-      maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 0
-    - serializedVersion: 16
-      name: Armature|BodyAction
-      takeName: Armature|BodyAction
-      internalID: -3908598790589692577
-      firstFrame: 0
-      lastFrame: 0
-      wrapMode: 0
-      orientationOffsetY: 0
-      level: 0
-      cycleOffset: 0
-      loop: 0
-      hasAdditiveReferencePose: 0
-      loopTime: 0
-      loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
-      loopBlendPositionXZ: 0
-      keepOriginalOrientation: 0
-      keepOriginalPositionY: 1
-      keepOriginalPositionXZ: 0
-      heightFromFeet: 0
-      mirror: 0
-      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
-      curves: []
-      events: []
-      transformMask: []
-      maskType: 3
-      maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 0
-    - serializedVersion: 16
       name: Idle
       takeName: Armature|ArmatureAction
       internalID: 6727113931054076539
       firstFrame: 0
-      lastFrame: 50
+      lastFrame: 49
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
@@ -136,7 +77,7 @@ ModelImporter:
       cycleOffset: 0
       loop: 0
       hasAdditiveReferencePose: 0
-      loopTime: 0
+      loopTime: 1
       loopBlend: 0
       loopBlendOrientation: 0
       loopBlendPositionY: 0
@@ -205,431 +146,7 @@ ModelImporter:
   importAnimation: 1
   humanDescription:
     serializedVersion: 3
-    human:
-    - boneName: Armature
-      humanName: Hips
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pierna.L
-      humanName: LeftUpperLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pierna.R
-      humanName: RightUpperLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Tobillo.L
-      humanName: LeftLowerLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Tobillo.R
-      humanName: RightLowerLeg
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Empeine.L
-      humanName: LeftFoot
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Empeine.R
-      humanName: RightFoot
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Abdomen
-      humanName: Spine
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: PechoBajo
-      humanName: Chest
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: PechoAlto
-      humanName: Neck
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Cuello
-      humanName: Head
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Clavicula.L
-      humanName: LeftShoulder
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Clavicula.R
-      humanName: RightShoulder
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Brazo.L
-      humanName: LeftUpperArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Brazo.R
-      humanName: RightUpperArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Antebrazo.L
-      humanName: LeftLowerArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Antebrazo.R
-      humanName: RightLowerArm
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Mano.L
-      humanName: LeftHand
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Mano.R
-      humanName: RightHand
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: DedosPie.L
-      humanName: LeftToes
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: DedosPie.R
-      humanName: RightToes
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Cabeza
-      humanName: RightEye
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pulgar1.L
-      humanName: Left Thumb Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pulgar2.L
-      humanName: Left Thumb Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pulgar3.L
-      humanName: Left Thumb Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Indice1.L
-      humanName: Left Index Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Indice2.L
-      humanName: Left Index Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Indice3.L
-      humanName: Left Index Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Corazon1.L
-      humanName: Left Middle Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Corazon2.L
-      humanName: Left Middle Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Corazon3.L
-      humanName: Left Middle Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Anular1.L
-      humanName: Left Ring Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Anular2.L
-      humanName: Left Ring Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Anular3.L
-      humanName: Left Ring Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: "Me\xF1ique1.L"
-      humanName: Left Little Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: "Me\xF1ique2.L"
-      humanName: Left Little Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: "Me\xF1ique3.L"
-      humanName: Left Little Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pulgar1.R
-      humanName: Right Thumb Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pulgar2.R
-      humanName: Right Thumb Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Pulgar3.R
-      humanName: Right Thumb Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Indice1.R
-      humanName: Right Index Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Indice2.R
-      humanName: Right Index Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Indice3.R
-      humanName: Right Index Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Corazon1.R
-      humanName: Right Middle Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Corazon2.R
-      humanName: Right Middle Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Corazon3.R
-      humanName: Right Middle Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Anular1.R
-      humanName: Right Ring Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Anular2.R
-      humanName: Right Ring Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: Anular3.R
-      humanName: Right Ring Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: "Me\xF1ique1.R"
-      humanName: Right Little Proximal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: "Me\xF1ique2.R"
-      humanName: Right Little Intermediate
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: "Me\xF1ique3.R"
-      humanName: Right Little Distal
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
-    - boneName: PechoMedio
-      humanName: UpperChest
-      limit:
-        min: {x: 0, y: 0, z: 0}
-        max: {x: 0, y: 0, z: 0}
-        value: {x: 0, y: 0, z: 0}
-        length: 0
-        modified: 0
+    human: []
     skeleton:
     - name: Player(Clone)
       parentName: 
@@ -656,66 +173,6 @@ ModelImporter:
       position: {x: 0.00024927213, y: -0.00062014494, z: 0.00079763826}
       rotation: {x: -0.5246359, y: -0.019271672, z: 0.8485484, w: 0.06596458}
       scale: {x: 1.0000039, y: 1.0000001, z: 1.0000045}
-    - name: IK_Mano.L
-      parentName: Root
-      position: {x: -0.019913375, y: -0.00048675534, z: 0.017415779}
-      rotation: {x: -0.1175072, y: -0.16138971, z: -0.7348725, w: -0.6481573}
-      scale: {x: 0.9999999, y: 0.99999964, z: 0.99999964}
-    - name: POLE_Codo.L
-      parentName: IK_Mano.L
-      position: {x: -0.0065069147, y: -0.0027775385, z: -0.0051821196}
-      rotation: {x: 0.026081268, y: -0.00027453154, z: 0.0039639245, w: 0.999652}
-      scale: {x: 1.0000006, y: 0.9999997, z: 1.000001}
-    - name: POLE_Codo.L_end
-      parentName: POLE_Codo.L
-      position: {x: -0, y: 0.0051867776, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: IK_Pie.L
-      parentName: Root
-      position: {x: -0.0010435723, y: -0.00056574127, z: 0.0035134314}
-      rotation: {x: -0.22903804, y: -0.033016358, z: -0.97098863, w: 0.06027105}
-      scale: {x: 0.99999803, y: 0.9999994, z: 0.99999934}
-    - name: POLE_Rodilla.L
-      parentName: IK_Pie.L
-      position: {x: 0.008506243, y: -0.014459491, z: -0.00045132756}
-      rotation: {x: 0.0000043213367, y: -0.000003149733, z: -0.7071067, w: 0.7071069}
-      scale: {x: 1.0000007, y: 0.9999998, z: 1}
-    - name: POLE_Rodilla.L_end
-      parentName: POLE_Rodilla.L
-      position: {x: -0, y: 0.009583981, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: IK_Mano.R
-      parentName: Root
-      position: {x: -0.026689598, y: -0.002047667, z: 0.005843621}
-      rotation: {x: 0.73449934, y: -0.6478853, z: -0.11899784, w: 0.16307965}
-      scale: {x: 1.0000006, y: 1.0000005, z: 0.99999994}
-    - name: POLE_Codo.R
-      parentName: IK_Mano.R
-      position: {x: 0.0065478645, y: -0.0027774961, z: -0.005182181}
-      rotation: {x: -0.036927853, y: -0.000024043025, z: 0.003936321, w: 0.9993102}
-      scale: {x: 1.0000001, y: 0.9999992, z: 0.9999997}
-    - name: POLE_Codo.R_end
-      parentName: POLE_Codo.R
-      position: {x: -0, y: 0.0051867813, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: IK_Pie.R
-      parentName: Root
-      position: {x: -0.0034785708, y: -0.001065784, z: -0.0017664349}
-      rotation: {x: -0.97098863, y: -0.06027087, z: 0.22903794, w: -0.03301648}
-      scale: {x: 0.9999969, y: 0.99999934, z: 0.9999991}
-    - name: POLE_Rodilla.R
-      parentName: IK_Pie.R
-      position: {x: -0.0085062515, y: -0.014459486, z: -0.0004514218}
-      rotation: {x: 0.0000039786096, y: 0.0000040791924, z: -0.7071066, w: -0.707107}
-      scale: {x: 1.0000014, y: 1.0000007, z: 1.0000012}
-    - name: POLE_Rodilla.R_end
-      parentName: POLE_Rodilla.R
-      position: {x: -0, y: 0.009583981, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
     - name: Cintura
       parentName: Root
       position: {x: -0.020994136, y: -0.0015624379, z: 0.010767085}
@@ -729,33 +186,13 @@ ModelImporter:
     - name: PechoBajo
       parentName: Abdomen
       position: {x: 2.1044317e-11, y: 0.0042346776, z: 3.0295266e-11}
-      rotation: {x: -0.0054012067, y: -0.0018952696, z: 0.18654205, w: 0.9824304}
+      rotation: {x: -0.005401206, y: -0.0018952696, z: 0.18654203, w: 0.9824304}
       scale: {x: 1.0000007, y: 1.000001, z: 1.0000013}
     - name: PechoMedio
       parentName: PechoBajo
       position: {x: 0.0000000015141921, y: 0.0024978667, z: -2.9976945e-11}
       rotation: {x: 0.008360438, y: 0.0006906087, z: -0.09511064, w: 0.99543136}
       scale: {x: 1.0000026, y: 0.9999987, z: 1.000001}
-    - name: PechoAlto
-      parentName: PechoMedio
-      position: {x: 8.2255514e-10, y: 0.0025832052, z: -4.0745363e-12}
-      rotation: {x: 0.00048847863, y: -0.00017765972, z: -0.10883196, w: 0.9940601}
-      scale: {x: 1.0000007, y: 0.9999987, z: 1}
-    - name: Cuello
-      parentName: PechoAlto
-      position: {x: 5.138998e-11, y: 0.0024676668, z: -5.8596327e-12}
-      rotation: {x: -0.029664489, y: 0.0018797447, z: -0.068053424, w: 0.9972388}
-      scale: {x: 1.0000013, y: 0.9999995, z: 1.0000004}
-    - name: Cabeza
-      parentName: Cuello
-      position: {x: 3.3043035e-10, y: 0.002314258, z: -1.2805685e-11}
-      rotation: {x: 0.040038742, y: -0.0023388532, z: 0.13826211, w: 0.9895833}
-      scale: {x: 0.99999917, y: 1.0000005, z: 1}
-    - name: Cabeza_end
-      parentName: Cabeza
-      position: {x: -0, y: 0.0023430823, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
     - name: Clavicula.L
       parentName: PechoMedio
       position: {x: -0.000010202102, y: 0.002604312, z: 0.00067819015}
@@ -769,73 +206,33 @@ ModelImporter:
     - name: Antebrazo.L
       parentName: Brazo.L
       position: {x: 8.9406965e-10, y: 0.0057530585, z: 8.1956386e-10}
-      rotation: {x: 0.004122181, y: 0.89751285, z: 0.07098243, w: 0.4352185}
+      rotation: {x: 0.0041221813, y: 0.8975129, z: 0.070982434, w: 0.43521854}
       scale: {x: 0.99999976, y: 1.0000021, z: 1.0000008}
+    - name: Antebrazo.L.001
+      parentName: Antebrazo.L
+      position: {x: -6.705522e-10, y: 0.0051639113, z: 0}
+      rotation: {x: 0.61071455, y: -0.3272526, z: -0.37602645, w: -0.61525416}
+      scale: {x: 0.99999017, y: 1.0000092, z: 0.99999845}
+    - name: Antebrazo.L.001_end
+      parentName: Antebrazo.L.001
+      position: {x: -0, y: 0.000000019073486, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Antebrazo.L.002
+      parentName: Antebrazo.L
+      position: {x: -6.705522e-10, y: 0.0051639113, z: 0}
+      rotation: {x: 0.61071455, y: -0.3272526, z: -0.37602645, w: -0.61525416}
+      scale: {x: 0.99999017, y: 1.0000092, z: 0.99999845}
+    - name: Antebrazo.L.002_end
+      parentName: Antebrazo.L.002
+      position: {x: -0, y: 0.000000019073486, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
     - name: Mano.L
       parentName: Antebrazo.L
       position: {x: -6.705522e-10, y: 0.0051639113, z: 0}
-      rotation: {x: 0.018175311, y: -0.86632013, z: -0.031610657, w: 0.49815643}
+      rotation: {x: 0.018175313, y: -0.8663202, z: -0.03161066, w: 0.49815646}
       scale: {x: 0.9999899, y: 0.99999803, z: 1.0000095}
-    - name: Pulgar1.L
-      parentName: Mano.L
-      position: {x: -0.0005726923, y: 0.0011469087, z: 5.9604643e-10}
-      rotation: {x: -0.2146024, y: 0.6737546, z: 0.214603, w: 0.67375517}
-      scale: {x: 0.9999998, y: 1.0000015, z: 1.0000006}
-    - name: Pulgar2.L
-      parentName: Pulgar1.L
-      position: {x: -0, y: 0.0006268522, z: -7.4505804e-11}
-      rotation: {x: -0.01614278, y: -0.0000010430809, z: 0.000000059604623, w: 0.9998697}
-      scale: {x: 1.0000051, y: 0.99999624, z: 0.9999998}
-    - name: Pulgar3.L
-      parentName: Pulgar2.L
-      position: {x: 0.000000001117587, y: 0.0005326493, z: -0.000000001490116}
-      rotation: {x: 0.03951893, y: -0.00000003991339, z: -0.0000051088778, w: 0.9992189}
-      scale: {x: 1.0000008, y: 0.99999803, z: 1.0000055}
-    - name: Pulgar3.L_end
-      parentName: Pulgar3.L
-      position: {x: -0, y: 0.00042767337, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: Indice1.L
-      parentName: Mano.L
-      position: {x: -0.0005133295, y: 0.0025542206, z: -2.9802322e-10}
-      rotation: {x: -0.04734769, y: 0.70551986, z: 0.047350604, w: 0.70551974}
-      scale: {x: 1.0000076, y: 0.99999416, z: 1.0000013}
-    - name: Indice2.L
-      parentName: Indice1.L
-      position: {x: 0.0000000035017729, y: 0.000506584, z: 2.9802322e-10}
-      rotation: {x: 0.007059553, y: -0.00000053644163, z: 0.000000011175867, w: 0.9999751}
-      scale: {x: 0.99999726, y: 1.0000044, z: 1.0000027}
-    - name: Indice3.L
-      parentName: Indice2.L
-      position: {x: -0.000000001490116, y: 0.00047158363, z: -0.0000000010430813}
-      rotation: {x: 0.041460536, y: 0.0000000018902704, z: 0.0000003987227, w: 0.99914014}
-      scale: {x: 1.0000026, y: 0.99999803, z: 1.000002}
-    - name: Indice3.L_end
-      parentName: Indice3.L
-      position: {x: -0, y: 0.00050797046, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: Corazon1.L
-      parentName: Mano.L
-      position: {x: 0.000016922653, y: 0.0026952436, z: 7.4505804e-11}
-      rotation: {x: -0.0067969183, y: 0.7070739, z: 0.0067998874, w: 0.7070742}
-      scale: {x: 1.0000067, y: 0.9999932, z: 1.0000006}
-    - name: Corazon2.L
-      parentName: Corazon1.L
-      position: {x: 4.1443854e-10, y: 0.0005867639, z: 2.9802322e-10}
-      rotation: {x: 0.0067969607, y: -0.70707405, z: -0.00679985, w: 0.7070741}
-      scale: {x: 1.0000007, y: 1.000004, z: 0.9999968}
-    - name: Corazon3.L
-      parentName: Corazon2.L
-      position: {x: -0, y: 0.0005922984, z: -0.0000000055134297}
-      rotation: {x: -0.004015817, y: -0.7070953, z: -0.0040187566, w: 0.70709544}
-      scale: {x: 1.0000036, y: 0.99999756, z: 0.9999997}
-    - name: Corazon3.L_end
-      parentName: Corazon3.L
-      position: {x: -0, y: 0.00049643865, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
     - name: Anular1.L
       parentName: Mano.L
       position: {x: 0.00047948313, y: 0.0024921685, z: 3.352761e-10}
@@ -854,6 +251,46 @@ ModelImporter:
     - name: Anular3.L_end
       parentName: Anular3.L
       position: {x: -0, y: 0.0004979746, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Corazon1.L
+      parentName: Mano.L
+      position: {x: 0.000016922653, y: 0.0026952436, z: 7.4505804e-11}
+      rotation: {x: -0.006796919, y: 0.7070739, z: 0.006799888, w: 0.7070742}
+      scale: {x: 1.0000067, y: 0.9999932, z: 1.0000006}
+    - name: Corazon2.L
+      parentName: Corazon1.L
+      position: {x: 4.1443854e-10, y: 0.0005867639, z: 2.9802322e-10}
+      rotation: {x: 0.006796961, y: -0.7070741, z: -0.0067998506, w: 0.70707417}
+      scale: {x: 1.0000007, y: 1.000004, z: 0.9999968}
+    - name: Corazon3.L
+      parentName: Corazon2.L
+      position: {x: -0, y: 0.0005922984, z: -0.0000000055134297}
+      rotation: {x: -0.004015817, y: -0.7070953, z: -0.0040187566, w: 0.70709544}
+      scale: {x: 1.0000036, y: 0.99999756, z: 0.9999997}
+    - name: Corazon3.L_end
+      parentName: Corazon3.L
+      position: {x: -0, y: 0.00049643865, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Indice1.L
+      parentName: Mano.L
+      position: {x: -0.0005133295, y: 0.0025542206, z: -2.9802322e-10}
+      rotation: {x: -0.047347683, y: 0.7055198, z: 0.047350597, w: 0.7055197}
+      scale: {x: 1.0000076, y: 0.99999416, z: 1.0000013}
+    - name: Indice2.L
+      parentName: Indice1.L
+      position: {x: 0.0000000035017729, y: 0.000506584, z: 2.9802322e-10}
+      rotation: {x: 0.007059553, y: -0.00000053644163, z: 0.000000011175867, w: 0.9999751}
+      scale: {x: 0.99999726, y: 1.0000044, z: 1.0000027}
+    - name: Indice3.L
+      parentName: Indice2.L
+      position: {x: -0.000000001490116, y: 0.00047158363, z: -0.0000000010430813}
+      rotation: {x: 0.041460536, y: 0.0000000018902704, z: 0.0000003987227, w: 0.99914014}
+      scale: {x: 1.0000026, y: 0.99999803, z: 1.000002}
+    - name: Indice3.L_end
+      parentName: Indice3.L
+      position: {x: -0, y: 0.00050797046, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
     - name: "Me\xF1ique1.L"
@@ -876,24 +313,24 @@ ModelImporter:
       position: {x: -0, y: 0.00035823576, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: Antebrazo.L.001
-      parentName: Antebrazo.L
-      position: {x: -6.705522e-10, y: 0.0051639113, z: 0}
-      rotation: {x: 0.61071455, y: -0.3272526, z: -0.37602645, w: -0.61525416}
-      scale: {x: 0.99999017, y: 1.0000092, z: 0.99999845}
-    - name: Antebrazo.L.001_end
-      parentName: Antebrazo.L.001
-      position: {x: -0, y: 0.000000019073486, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: Antebrazo.L.002
-      parentName: Antebrazo.L
-      position: {x: -6.705522e-10, y: 0.0051639113, z: 0}
-      rotation: {x: 0.61071455, y: -0.3272526, z: -0.37602645, w: -0.61525416}
-      scale: {x: 0.99999017, y: 1.0000092, z: 0.99999845}
-    - name: Antebrazo.L.002_end
-      parentName: Antebrazo.L.002
-      position: {x: -0, y: 0.000000019073486, z: 0}
+    - name: Pulgar1.L
+      parentName: Mano.L
+      position: {x: -0.0005726923, y: 0.0011469087, z: 5.9604643e-10}
+      rotation: {x: -0.21460241, y: 0.67375463, z: 0.21460302, w: 0.6737552}
+      scale: {x: 0.9999998, y: 1.0000015, z: 1.0000006}
+    - name: Pulgar2.L
+      parentName: Pulgar1.L
+      position: {x: -0, y: 0.0006268522, z: -7.4505804e-11}
+      rotation: {x: -0.01614278, y: -0.0000010430809, z: 0.000000059604623, w: 0.9998697}
+      scale: {x: 1.0000051, y: 0.99999624, z: 0.9999998}
+    - name: Pulgar3.L
+      parentName: Pulgar2.L
+      position: {x: 0.000000001117587, y: 0.0005326493, z: -0.000000001490116}
+      rotation: {x: 0.03951893, y: -0.00000003991339, z: -0.0000051088778, w: 0.9992189}
+      scale: {x: 1.0000008, y: 0.99999803, z: 1.0000055}
+    - name: Pulgar3.L_end
+      parentName: Pulgar3.L
+      position: {x: -0, y: 0.00042767337, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
     - name: Clavicula.R
@@ -911,29 +348,69 @@ ModelImporter:
       position: {x: -0.0000000017136335, y: 0.005578935, z: -0.0000000010803342}
       rotation: {x: -0.0023936247, y: 0.89751804, z: 0.071760766, w: -0.43509328}
       scale: {x: 1.0000013, y: 0.9999991, z: 1.0000012}
+    - name: Antebrazo.R.001
+      parentName: Antebrazo.R
+      position: {x: -4.4703483e-10, y: 0.0051639066, z: -0.0000000017136335}
+      rotation: {x: -0.61691433, y: -0.32342732, z: -0.37932208, w: 0.60903716}
+      scale: {x: 0.9999916, y: 1.0000074, z: 1.0000008}
+    - name: Antebrazo.R.001_end
+      parentName: Antebrazo.R.001
+      position: {x: -0, y: 0.000000019073486, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Antebrazo.R.002
+      parentName: Antebrazo.R
+      position: {x: -4.4703483e-10, y: 0.0051639066, z: -0.0000000017136335}
+      rotation: {x: -0.61691433, y: -0.32342732, z: -0.37932208, w: 0.60903716}
+      scale: {x: 0.9999916, y: 1.0000074, z: 1.0000008}
+    - name: Antebrazo.R.002_end
+      parentName: Antebrazo.R.002
+      position: {x: -0, y: 0.000000019073486, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
     - name: Mano.R
       parentName: Antebrazo.R
       position: {x: -4.4703483e-10, y: 0.0051639066, z: -0.0000000017136335}
       rotation: {x: -0.018177202, y: -0.8663202, z: -0.03160731, w: -0.49815655}
       scale: {x: 0.9999919, y: 1.0000004, z: 1.0000086}
-    - name: Pulgar1.R
+    - name: Anular1.R
       parentName: Mano.R
-      position: {x: 0.0005726911, y: 0.0011469063, z: 8.1956386e-10}
-      rotation: {x: 0.21460332, y: 0.67375445, z: 0.21460041, w: -0.6737558}
-      scale: {x: 0.9999995, y: 0.99999905, z: 1.0000011}
-    - name: Pulgar2.R
-      parentName: Pulgar1.R
-      position: {x: 2.2351741e-10, y: 0.00062684715, z: -0.000000001490116}
-      rotation: {x: -0.016142976, y: -0.0000009536741, z: 0.000000014901158, w: 0.9998697}
-      scale: {x: 1, y: 1.0000002, z: 0.99999964}
-    - name: Pulgar3.R
-      parentName: Pulgar2.R
-      position: {x: -1.4901161e-10, y: 0.00053264794, z: -0.0000000026077032}
-      rotation: {x: 0.039523635, y: -0.0000005036019, z: -0.000005813316, w: 0.99921864}
-      scale: {x: 1.0000004, y: 0.9999968, z: 1.0000055}
-    - name: Pulgar3.R_end
-      parentName: Pulgar3.R
-      position: {x: -0, y: 0.00042767337, z: 0}
+      position: {x: -0.00047948404, y: 0.0024921638, z: 7.45058e-10}
+      rotation: {x: -0.022297746, y: 0.7067551, z: 0.022294484, w: 0.7067553}
+      scale: {x: 1.000002, y: 0.9999983, z: 0.9999992}
+    - name: Anular2.R
+      parentName: Anular1.R
+      position: {x: -1.862645e-10, y: 0.00053695607, z: 0}
+      rotation: {x: -0.032461856, y: 0.00000038743005, z: 0.00000017322594, w: 0.999473}
+      scale: {x: 1.000002, y: 0.9999999, z: 0.9999999}
+    - name: Anular3.R
+      parentName: Anular2.R
+      position: {x: -2.3283064e-12, y: 0.0005744343, z: -2.6077032e-10}
+      rotation: {x: 0.024313044, y: -0.000000029230844, z: -0.000000144291, w: 0.9997045}
+      scale: {x: 1.0000008, y: 1.0000011, z: 1.0000005}
+    - name: Anular3.R_end
+      parentName: Anular3.R
+      position: {x: -0, y: 0.0004979746, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Corazon1.R
+      parentName: Mano.R
+      position: {x: -0.000016923696, y: 0.002695238, z: 8.1956386e-10}
+      rotation: {x: 0.006799872, y: 0.7070739, z: 0.006796821, w: -0.70707434}
+      scale: {x: 1.0000044, y: 0.9999939, z: 0.9999997}
+    - name: Corazon2.R
+      parentName: Corazon1.R
+      position: {x: -0.000000003359746, y: 0.0005867662, z: -7.45058e-10}
+      rotation: {x: -0.0067998883, y: -0.707074, z: -0.0067969016, w: -0.7070743}
+      scale: {x: 0.9999993, y: 1.0000017, z: 0.99999833}
+    - name: Corazon3.R
+      parentName: Corazon2.R
+      position: {x: -0.0000000010430813, y: 0.00059229904, z: -3.7252902e-11}
+      rotation: {x: -0.0040187, y: 0.7070953, z: 0.004015601, w: 0.70709544}
+      scale: {x: 0.9999992, y: 1.0000006, z: 0.99999994}
+    - name: Corazon3.R_end
+      parentName: Corazon3.R
+      position: {x: -0, y: 0.00049643865, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
     - name: Indice1.R
@@ -956,50 +433,10 @@ ModelImporter:
       position: {x: -0, y: 0.00050797046, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: Corazon1.R
-      parentName: Mano.R
-      position: {x: -0.000016923696, y: 0.002695238, z: 8.1956386e-10}
-      rotation: {x: 0.0067998716, y: 0.70707387, z: 0.0067968206, w: -0.7070743}
-      scale: {x: 1.0000044, y: 0.9999939, z: 0.9999997}
-    - name: Corazon2.R
-      parentName: Corazon1.R
-      position: {x: -0.000000003359746, y: 0.0005867662, z: -7.45058e-10}
-      rotation: {x: -0.0067998883, y: -0.7070739, z: -0.0067969016, w: -0.7070742}
-      scale: {x: 0.9999993, y: 1.0000017, z: 0.99999833}
-    - name: Corazon3.R
-      parentName: Corazon2.R
-      position: {x: -0.0000000010430813, y: 0.00059229904, z: -3.7252902e-11}
-      rotation: {x: -0.0040187, y: 0.7070953, z: 0.004015601, w: 0.70709544}
-      scale: {x: 0.9999992, y: 1.0000006, z: 0.99999994}
-    - name: Corazon3.R_end
-      parentName: Corazon3.R
-      position: {x: -0, y: 0.00049643865, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: Anular1.R
-      parentName: Mano.R
-      position: {x: -0.00047948404, y: 0.0024921638, z: 7.45058e-10}
-      rotation: {x: -0.022297746, y: 0.7067551, z: 0.022294484, w: 0.7067553}
-      scale: {x: 1.000002, y: 0.9999983, z: 0.9999992}
-    - name: Anular2.R
-      parentName: Anular1.R
-      position: {x: -1.862645e-10, y: 0.00053695607, z: 0}
-      rotation: {x: -0.032461856, y: 0.00000038743005, z: 0.00000017322594, w: 0.999473}
-      scale: {x: 1.000002, y: 0.9999999, z: 0.9999999}
-    - name: Anular3.R
-      parentName: Anular2.R
-      position: {x: -2.3283064e-12, y: 0.0005744343, z: -2.6077032e-10}
-      rotation: {x: 0.024313044, y: -0.000000029230844, z: -0.000000144291, w: 0.9997045}
-      scale: {x: 1.0000008, y: 1.0000011, z: 1.0000005}
-    - name: Anular3.R_end
-      parentName: Anular3.R
-      position: {x: -0, y: 0.0004979746, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
     - name: "Me\xF1ique1.R"
       parentName: Mano.R
       position: {x: -0.0009251213, y: 0.0020578136, z: 0.000000001490116}
-      rotation: {x: -0.062229138, y: 0.7043633, z: 0.062225975, w: 0.7043635}
+      rotation: {x: -0.06222913, y: 0.7043633, z: 0.062225968, w: 0.7043635}
       scale: {x: 0.99999964, y: 1.0000002, z: 0.99999905}
     - name: "Me\xF1ique2.R"
       parentName: "Me\xF1ique1.R"
@@ -1016,24 +453,44 @@ ModelImporter:
       position: {x: -0, y: 0.00035823576, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: Antebrazo.R.001
-      parentName: Antebrazo.R
-      position: {x: -4.4703483e-10, y: 0.0051639066, z: -0.0000000017136335}
-      rotation: {x: -0.61691433, y: -0.32342732, z: -0.37932208, w: 0.60903716}
-      scale: {x: 0.9999916, y: 1.0000074, z: 1.0000008}
-    - name: Antebrazo.R.001_end
-      parentName: Antebrazo.R.001
-      position: {x: -0, y: 0.000000019073486, z: 0}
+    - name: Pulgar1.R
+      parentName: Mano.R
+      position: {x: 0.0005726911, y: 0.0011469063, z: 8.1956386e-10}
+      rotation: {x: 0.21460333, y: 0.6737545, z: 0.21460043, w: -0.6737559}
+      scale: {x: 0.9999995, y: 0.99999905, z: 1.0000011}
+    - name: Pulgar2.R
+      parentName: Pulgar1.R
+      position: {x: 2.2351741e-10, y: 0.00062684715, z: -0.000000001490116}
+      rotation: {x: -0.016142976, y: -0.0000009536741, z: 0.000000014901158, w: 0.9998697}
+      scale: {x: 1, y: 1.0000002, z: 0.99999964}
+    - name: Pulgar3.R
+      parentName: Pulgar2.R
+      position: {x: -1.4901161e-10, y: 0.00053264794, z: -0.0000000026077032}
+      rotation: {x: 0.039523635, y: -0.0000005036019, z: -0.000005813316, w: 0.99921864}
+      scale: {x: 1.0000004, y: 0.9999968, z: 1.0000055}
+    - name: Pulgar3.R_end
+      parentName: Pulgar3.R
+      position: {x: -0, y: 0.00042767337, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: Antebrazo.R.002
-      parentName: Antebrazo.R
-      position: {x: -4.4703483e-10, y: 0.0051639066, z: -0.0000000017136335}
-      rotation: {x: -0.61691433, y: -0.32342732, z: -0.37932208, w: 0.60903716}
-      scale: {x: 0.9999916, y: 1.0000074, z: 1.0000008}
-    - name: Antebrazo.R.002_end
-      parentName: Antebrazo.R.002
-      position: {x: -0, y: 0.000000019073486, z: 0}
+    - name: PechoAlto
+      parentName: PechoMedio
+      position: {x: 8.2255514e-10, y: 0.0025832052, z: -4.0745363e-12}
+      rotation: {x: 0.00048847863, y: -0.00017765972, z: -0.10883196, w: 0.9940601}
+      scale: {x: 1.0000007, y: 0.9999987, z: 1}
+    - name: Cuello
+      parentName: PechoAlto
+      position: {x: 5.138998e-11, y: 0.0024676668, z: -5.8596327e-12}
+      rotation: {x: -0.029664489, y: 0.0018797447, z: -0.068053424, w: 0.9972388}
+      scale: {x: 1.0000013, y: 0.9999995, z: 1.0000004}
+    - name: Cabeza
+      parentName: Cuello
+      position: {x: 3.3043035e-10, y: 0.002314258, z: -1.2805685e-11}
+      rotation: {x: 0.040038742, y: -0.0023388532, z: 0.13826211, w: 0.9895833}
+      scale: {x: 0.99999917, y: 1.0000005, z: 1}
+    - name: Cabeza_end
+      parentName: Cabeza
+      position: {x: -0, y: 0.0023430823, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
     - name: Pierna.L
@@ -1049,7 +506,7 @@ ModelImporter:
     - name: Tobillo.L
       parentName: Femur.L
       position: {x: -3.259629e-11, y: 0.013221627, z: 1.4100805e-10}
-      rotation: {x: -0.028036851, y: -0.0033709647, z: 0.11841919, w: 0.99256206}
+      rotation: {x: -0.028036851, y: -0.003370965, z: 0.11841919, w: 0.9925621}
       scale: {x: 1.0000005, y: 1.0000008, z: 1.0000006}
     - name: Empeine.L
       parentName: Tobillo.L
@@ -1116,6 +573,66 @@ ModelImporter:
       position: {x: -0, y: 0.00037863702, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
+    - name: IK_Mano.L
+      parentName: Root
+      position: {x: -0.019913375, y: -0.00048675534, z: 0.017415779}
+      rotation: {x: -0.1175072, y: -0.16138971, z: -0.7348725, w: -0.6481573}
+      scale: {x: 0.9999999, y: 0.99999964, z: 0.99999964}
+    - name: POLE_Codo.L
+      parentName: IK_Mano.L
+      position: {x: -0.0065069147, y: -0.0027775385, z: -0.0051821196}
+      rotation: {x: 0.026081264, y: -0.00027453154, z: 0.003963924, w: 0.999652}
+      scale: {x: 1.0000006, y: 0.9999997, z: 1.000001}
+    - name: POLE_Codo.L_end
+      parentName: POLE_Codo.L
+      position: {x: -0, y: 0.0051867776, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: IK_Mano.R
+      parentName: Root
+      position: {x: -0.026689598, y: -0.002047667, z: 0.005843621}
+      rotation: {x: 0.73449934, y: -0.6478853, z: -0.11899784, w: 0.16307965}
+      scale: {x: 1.0000006, y: 1.0000005, z: 0.99999994}
+    - name: POLE_Codo.R
+      parentName: IK_Mano.R
+      position: {x: 0.0065478645, y: -0.0027774961, z: -0.005182181}
+      rotation: {x: -0.036927853, y: -0.000024043025, z: 0.003936321, w: 0.9993102}
+      scale: {x: 1.0000001, y: 0.9999992, z: 0.9999997}
+    - name: POLE_Codo.R_end
+      parentName: POLE_Codo.R
+      position: {x: -0, y: 0.0051867813, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: IK_Pie.L
+      parentName: Root
+      position: {x: -0.0010435723, y: -0.00056574127, z: 0.0035134314}
+      rotation: {x: -0.22903804, y: -0.033016358, z: -0.97098863, w: 0.06027105}
+      scale: {x: 0.99999803, y: 0.9999994, z: 0.99999934}
+    - name: POLE_Rodilla.L
+      parentName: IK_Pie.L
+      position: {x: 0.008506243, y: -0.014459491, z: -0.00045132756}
+      rotation: {x: 0.0000043213367, y: -0.000003149733, z: -0.7071067, w: 0.7071069}
+      scale: {x: 1.0000007, y: 0.9999998, z: 1}
+    - name: POLE_Rodilla.L_end
+      parentName: POLE_Rodilla.L
+      position: {x: -0, y: 0.009583981, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: IK_Pie.R
+      parentName: Root
+      position: {x: -0.0034785708, y: -0.001065784, z: -0.0017664349}
+      rotation: {x: -0.97098863, y: -0.06027087, z: 0.22903794, w: -0.03301648}
+      scale: {x: 0.9999969, y: 0.99999934, z: 0.9999991}
+    - name: POLE_Rodilla.R
+      parentName: IK_Pie.R
+      position: {x: -0.0085062515, y: -0.014459486, z: -0.0004514218}
+      rotation: {x: 0.0000039786096, y: 0.0000040791924, z: -0.7071066, w: -0.707107}
+      scale: {x: 1.0000014, y: 1.0000007, z: 1.0000012}
+    - name: POLE_Rodilla.R_end
+      parentName: POLE_Rodilla.R
+      position: {x: -0, y: 0.009583981, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
     - name: Body
       parentName: Player(Clone)
       position: {x: 0.00043612998, y: 4.427414, z: -0.000707834}
@@ -1145,7 +662,7 @@ ModelImporter:
     skeletonHasParents: 1
   lastHumanDescriptionAvatarSource: {instanceID: 0}
   autoGenerateAvatarMappingIfUnspecified: 1
-  animationType: 3
+  animationType: 2
   humanoidOversampling: 1
   avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1

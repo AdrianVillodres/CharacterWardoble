@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Casual
   m_EditorClassIdentifier: Assembly-CSharp::SkinData
   skinName: Casual Outfit
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 06d30589aef79784a92a2e253bfda8d7, type: 3}
   outfitName: CasualOutfit
